@@ -1,8 +1,23 @@
-# Àlex Morales — Portafolis
+# Hola, soc l'Àlex Morales Luna
 
-Portafolis personal estàtic, fet amb HTML i CSS natius. No requereix generador, dependències ni pas de compilació.
+Soc estudiant d'Enginyeria Informàtica a la UAB, amb menció en Computació i formació prèvia en Desenvolupament d'Aplicacions Web (DAW) i Administració de Sistemes Informàtics en Xarxa (ASIX). He treballat en desenvolupament web B2B, administració de sistemes i suport tècnic.
 
-## Estructura
+Actualment busco pràctiques curriculars amb conveni UAB en desenvolupament de software, sistemes o dades. M'agrada entendre els problemes a fons i construir solucions útils, des de la interfície fins a la infraestructura.
+
+**[Visita el meu portafolis](https://morales-alex.github.io)** · [LinkedIn](https://www.linkedin.com/in/moraleslunaalex/) · [GitHub](https://github.com/morales-alex) · [Escriu-me](mailto:moraleslunaalex@gmail.com)
+
+## Projectes en curs
+
+- **Soccer Analytics** — pipeline de visió per computador per analitzar vídeo esportiu amb Python, OpenCV, NumPy i SciPy.
+- **SPT Game** — aplicació web multijugador en temps real amb Next.js, Socket.IO, PostgreSQL i Redis.
+
+## Tecnologies
+
+Python · TypeScript · JavaScript · C++ · Angular · Next.js · Node.js · OpenCV · Docker · Linux · PostgreSQL
+
+## Sobre aquest repositori
+
+Aquest repositori conté el codi del portafolis: HTML i CSS natius, sense generador, dependències ni pas de compilació.
 
 ```text
 .
@@ -21,7 +36,7 @@ Portafolis personal estàtic, fet amb HTML i CSS natius. No requereix generador,
 
 Les redireccions es conserven perquè els enllaços antics continuïn portant a les seccions corresponents de la pàgina principal.
 
-## Previsualització local
+### Previsualització local
 
 Des de l'arrel del repositori:
 
@@ -31,6 +46,6 @@ python -m http.server 8000
 
 Obre `http://localhost:8000` al navegador. No cal instal·lar paquets.
 
-## Publicació
+### Publicació
 
 GitHub Pages publica directament els fitxers estàtics de l'arrel del repositori. Després d'un canvi, comprova la pàgina localment i puja els fitxers a la branca configurada per GitHub Pages.
