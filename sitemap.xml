@@ -1,19 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://morales-alex.github.io/</loc>
-  </url><url>
-    <loc>https://morales-alex.github.io/projects/gexpenses/</loc>
-  </url><url>
-    <loc>https://morales-alex.github.io/categories/</loc>
-  </url><url>
-    <loc>https://morales-alex.github.io/contact/</loc>
-  </url><url>
-    <loc>https://morales-alex.github.io/curriculumvitae/</loc>
-  </url><url>
-    <loc>https://morales-alex.github.io/projects/</loc>
-  </url><url>
-    <loc>https://morales-alex.github.io/tags/</loc>
   </url>
 </urlset>
