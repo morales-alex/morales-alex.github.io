@@ -85,23 +85,28 @@ a:focus-visible {
 .brand {
   display: inline-flex;
   align-items: center;
+  gap: 10px;
   color: var(--ink);
-  font-size: 1.25rem;
-  font-weight: 850;
-  letter-spacing: -.08em;
+  font-size: .92rem;
+  font-weight: 760;
+  letter-spacing: -.035em;
   text-decoration: none;
 }
 
-.brand span {
+.brand-mark {
   display: grid;
+  flex: 0 0 auto;
   width: 34px;
   height: 34px;
-  margin-right: 5px;
   place-items: center;
   border-radius: 50%;
   background: var(--green);
-  font-size: 1rem;
-  letter-spacing: -.05em;
+  font-size: .86rem;
+  letter-spacing: 0;
+}
+
+.brand-name {
+  white-space: nowrap;
 }
 
 .nav-links {
@@ -1019,13 +1024,13 @@ p {
 }
 
 .footer-brand {
-  font-size: 1rem;
+  font-size: .78rem;
 }
 
-.footer-brand span {
+.footer-brand .brand-mark {
   width: 29px;
   height: 29px;
-  font-size: .83rem;
+  font-size: .75rem;
 }
 
 .site-footer p,
@@ -1122,10 +1127,15 @@ p {
   }
 
   .nav {
-    min-height: 68px;
+    min-height: 0;
+    flex-wrap: wrap;
+    row-gap: 8px;
+    padding-block: 9px;
   }
 
   .nav-links {
+    flex: 1 0 100%;
+    justify-content: space-between;
     gap: 8px;
   }
 
