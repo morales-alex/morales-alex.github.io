@@ -6,10 +6,11 @@ Actualment busco pràctiques curriculars amb conveni UAB en desenvolupament de s
 
 **[Visita el meu portafolis](https://morales-alex.github.io)** · [LinkedIn](https://www.linkedin.com/in/moraleslunaalex/) · [GitHub](https://github.com/morales-alex) · [Escriu-me](mailto:moraleslunaalex@gmail.com)
 
-## Projectes en curs
+## Projectes destacats
 
-- **Soccer Analytics** — pipeline de visió per computador per analitzar vídeo esportiu amb Python, OpenCV, NumPy i SciPy.
-- **SPT Game** — aplicació web multijugador en temps real amb Next.js, Socket.IO, PostgreSQL i Redis.
+- **[GExpenses](https://github.com/morales-alex/GExpenses)** — aplicació web per repartir les despeses d'una activitat entre els participants. Projecte en equip amb Alex Algarra i Max Freixa.
+- **Soccer Analytics** — pipeline de visió per computador per analitzar vídeo esportiu amb Python, OpenCV, NumPy i SciPy; en desenvolupament.
+- **SPT Game** — aplicació web multijugador en temps real amb Next.js, Socket.IO, PostgreSQL i Redis; en desenvolupament.
 
 ## Tecnologies
 
