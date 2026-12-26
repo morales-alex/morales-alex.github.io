@@ -1012,12 +1012,66 @@ p {
   text-transform: uppercase;
 }
 
-.timeline-main > p:last-child {
+.timeline-main > p:not(.timeline-place):not(.timeline-extra) {
   max-width: 700px;
   margin: 0;
   color: var(--ink-muted);
   font-size: .9rem;
   line-height: 1.75;
+}
+
+.timeline-extra {
+  max-width: 700px;
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-grid);
+  color: var(--ink-muted);
+  font-size: .86rem;
+  line-height: 1.7;
+}
+
+.timeline-extra-label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--accent-forest);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.timeline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 4px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--ink-primary);
+  color: var(--ink-primary);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: .1em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color .15s ease, border-color .15s ease;
+}
+
+.timeline-link:hover {
+  border-color: var(--accent-forest);
+  color: var(--accent-forest);
+}
+
+.timeline-link span {
+  display: inline-block;
+  transition: transform .15s ease;
+}
+
+.timeline-link:hover span {
+  transform: translate(3px, -3px);
 }
 
 .timeline-number {
