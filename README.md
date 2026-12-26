@@ -31,7 +31,6 @@ Aquest repositori conté el codi del portafolis: HTML, CSS i JavaScript natius, 
 │   ├── css/
 │   │   └── site.css           # Estils del lloc
 │   └── js/
-│       ├── analytics.js       # Esdeveniments sense cookies (Plausible)
 │       ├── contact-copy.js    # Còpia de l'email amb feedback
 │       ├── intro-config.js    # Paràmetres centralitzats de la intro
 │       └── intro-overlay.js   # Motor de la cortina i l'acordió variable
