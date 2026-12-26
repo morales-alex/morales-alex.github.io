@@ -81,9 +81,10 @@
       timeoutMs: 400
     },
 
-    /* Mostra la intro només un cop per sessió del navegador. */
-    oncePerSession: true,
-    sessionKey: "intro-seen",
+    /* Torna a mostrar la intro passades aquestes hores (24 = un cop al dia).
+       Posa 0 per mostrar-la sempre. */
+    repeatAfterHours: 24,
+    storageKey: "intro-seen-at",
 
     /* Micro-etiquetas discretas de la cortina (mono, 11px). */
     microLabel: "ESTUDIANT D'ENGINYERIA INFORMÀTICA",

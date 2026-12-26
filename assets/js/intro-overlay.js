@@ -12,20 +12,23 @@
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   function hasSeenIntro(config) {
-    if (!config.oncePerSession) return false;
+    if (!config.repeatAfterHours) return false;
     try {
-      return window.sessionStorage.getItem(config.sessionKey) === "1";
+      var seenAt = Number(window.localStorage.getItem(config.storageKey));
+      if (!seenAt) return false;
+      var elapsed = Date.now() - seenAt;
+      return elapsed >= 0 && elapsed < config.repeatAfterHours * 60 * 60 * 1000;
     } catch (error) {
       return false;
     }
   }
 
   function markIntroSeen(config) {
-    if (!config.oncePerSession) return;
+    if (!config.repeatAfterHours) return;
     try {
-      window.sessionStorage.setItem(config.sessionKey, "1");
+      window.localStorage.setItem(config.storageKey, String(Date.now()));
     } catch (error) {
-      /* Sense emmagatzematge de sessió la intro simplement es torna a mostrar. */
+      /* Sense emmagatzematge local la intro simplement es torna a mostrar. */
     }
   }
 
