@@ -18,11 +18,15 @@ Python · TypeScript · JavaScript · C++ · React · Angular · Node.js · Fast
 
 ## Sobre aquest repositori
 
+El portafolis està disponible en català (a l'arrel) i en anglès (`/en/`), amb un selector de llengua al menú. Els dos fitxers comparteixen el mateix CSS i JavaScript.
+
 Aquest repositori conté el codi del portafolis: HTML, CSS i JavaScript natius, sense generador, dependències ni pas de compilació.
 
 ```text
 .
-├── index.html                 # Pàgina principal i contingut del portafolis
+├── index.html                 # Pàgina principal en català
+├── en/
+│   └── index.html             # Versió en anglès
 ├── 404.html                   # Pàgina d'error de GitHub Pages
 ├── robots.txt
 ├── sitemap.xml

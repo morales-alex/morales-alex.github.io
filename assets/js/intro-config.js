@@ -8,6 +8,8 @@
 (function () {
   "use strict";
 
+  var lang = document.documentElement.lang.indexOf("en") === 0 ? "en" : "ca";
+
   var INTRO_CONFIG = {
     /* Texto exacto que aparece en la cortina. */
     text: "Àlex Morales Luna",
@@ -87,8 +89,9 @@
     storageKey: "intro-seen-at",
 
     /* Micro-etiquetas discretas de la cortina (mono, 11px). */
-    microLabel: "ESTUDIANT D'ENGINYERIA INFORMÀTICA",
-    microIndex: "PORTFOLIS / 2026"
+    microLabel: lang === "en" ? "COMPUTER ENGINEERING STUDENT" : "ESTUDIANT D'ENGINYERIA INFORMÀTICA",
+    microIndex: lang === "en" ? "PORTFOLIO / 2026" : "PORTFOLIS / 2026",
+    skipLabel: lang === "en" ? "Skip intro" : "Saltar intro"
   };
 
   window.INTRO_CONFIG = Object.freeze(INTRO_CONFIG);

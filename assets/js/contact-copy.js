@@ -8,6 +8,8 @@
   if (!button) return;
 
   var email = button.getAttribute("data-copy-email");
+  var copiedLabel = button.getAttribute("data-copy-success") || "Copiat";
+  var errorLabel = button.getAttribute("data-copy-error") || "Error";
   var defaultLabel = button.textContent;
   var timer = 0;
 
@@ -44,18 +46,18 @@
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(email).then(
         function () {
-          showState("Copiat", true);
+          showState(copiedLabel, true);
         },
         function () {
-          if (fallbackCopy(email)) showState("Copiat", true);
-          else showState("Error", false);
+          if (fallbackCopy(email)) showState(copiedLabel, true);
+          else showState(errorLabel, false);
         }
       );
       return;
     }
 
-    if (fallbackCopy(email)) showState("Copiat", true);
-    else showState("Error", false);
+    if (fallbackCopy(email)) showState(copiedLabel, true);
+    else showState(errorLabel, false);
   }
 
   button.addEventListener("click", copyEmail);

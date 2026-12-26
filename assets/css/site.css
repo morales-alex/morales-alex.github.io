@@ -199,6 +199,22 @@ p {
   color: var(--bg-canvas);
 }
 
+.nav-links .nav-lang a {
+  display: inline-flex;
+  min-width: 28px;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 6px;
+  border: 1px solid var(--border-grid);
+  color: var(--ink-primary);
+  line-height: 1.4;
+}
+
+.nav-links .nav-lang a:hover {
+  border-color: var(--accent-forest);
+  color: var(--accent-forest);
+}
+
 /* ==========================================================================
    Hero
    ========================================================================== */
@@ -1657,12 +1673,25 @@ p {
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 760px) {
   .nav {
+    position: relative;
     min-height: 0;
     flex-wrap: wrap;
     gap: 8px;
     padding-block: 10px;
+  }
+
+  .nav-lang {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+  }
+
+  .nav-links .nav-lang a {
+    min-width: 26px;
+    padding: 3px 5px;
+    font-size: 9.5px;
   }
 
   .nav-links {
@@ -1680,7 +1709,25 @@ p {
     gap: 5px;
     padding: 7px 8px;
   }
+}
 
+@media (max-width: 340px) {
+  .nav-links {
+    gap: 4px;
+  }
+
+  .nav-links a {
+    font-size: 9px;
+    letter-spacing: .03em;
+  }
+
+  .nav-links .nav-contact {
+    gap: 4px;
+    padding: 6px;
+  }
+}
+
+@media (max-width: 600px) {
   .hero {
     grid-template-columns: 1fr;
     gap: 44px;

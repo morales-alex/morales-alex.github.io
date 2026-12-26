@@ -151,7 +151,7 @@
     var skip = document.createElement("button");
     skip.className = "intro-overlay__skip";
     skip.type = "button";
-    skip.textContent = "Saltar intro";
+    skip.textContent = config.skipLabel || "Saltar intro";
 
     overlay.appendChild(micro);
     overlay.appendChild(name);
