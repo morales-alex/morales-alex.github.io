@@ -11,6 +11,24 @@
   var root = document.documentElement;
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+  function hasSeenIntro(config) {
+    if (!config.oncePerSession) return false;
+    try {
+      return window.sessionStorage.getItem(config.sessionKey) === "1";
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function markIntroSeen(config) {
+    if (!config.oncePerSession) return;
+    try {
+      window.sessionStorage.setItem(config.sessionKey, "1");
+    } catch (error) {
+      /* Sense emmagatzematge de sessió la intro simplement es torna a mostrar. */
+    }
+  }
+
   function clamp01(value) {
     return value < 0 ? 0 : value > 1 ? 1 : value;
   }
@@ -127,13 +145,20 @@
       });
     });
 
+    var skip = document.createElement("button");
+    skip.className = "intro-overlay__skip";
+    skip.type = "button";
+    skip.textContent = "Saltar intro";
+
     overlay.appendChild(micro);
     overlay.appendChild(name);
+    overlay.appendChild(skip);
 
     return {
       overlay: overlay,
       name: name,
-      chars: chars
+      chars: chars,
+      skip: skip
     };
   }
 
@@ -184,6 +209,15 @@
     document.body.appendChild(this.nodes.overlay);
     root.classList.remove("intro-pending");
     root.classList.add("intro-locked");
+
+    var self = this;
+    this.nodes.skip.addEventListener("click", function () {
+      self.finish();
+    });
+    this.onKeyDown = function (event) {
+      if (event.key === "Escape") self.finish();
+    };
+    document.addEventListener("keydown", this.onKeyDown);
   };
 
   IntroOverlay.prototype.setCharState = function (entry, weight, spacing, blur, opacity) {
@@ -347,6 +381,12 @@
 
   IntroOverlay.prototype.finish = function () {
     if (this.finished) return;
+    markIntroSeen(this.config);
+
+    if (this.onKeyDown) {
+      document.removeEventListener("keydown", this.onKeyDown);
+      this.onKeyDown = null;
+    }
 
     if (!this.nodes) {
       this.finished = true;
@@ -379,8 +419,9 @@
   };
 
   IntroOverlay.prototype.init = function () {
-    if (this.isReduced || !this.config) {
+    if (this.isReduced || !this.config || hasSeenIntro(this.config)) {
       root.classList.remove("intro-pending");
+      root.classList.remove("intro-locked");
       return;
     }
 

@@ -81,6 +81,10 @@
       timeoutMs: 400
     },
 
+    /* Mostra la intro només un cop per sessió del navegador. */
+    oncePerSession: true,
+    sessionKey: "intro-seen",
+
     /* Micro-etiquetas discretas de la cortina (mono, 11px). */
     microLabel: "ESTUDIANT D'ENGINYERIA INFORMÀTICA",
     microIndex: "PORTFOLIS / 2026"

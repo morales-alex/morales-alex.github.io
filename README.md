@@ -27,12 +27,15 @@ Aquest repositori conté el codi del portafolis: HTML, CSS i JavaScript natius, 
 ├── robots.txt
 ├── sitemap.xml
 ├── assets/
+│   ├── cv-alex-morales.pdf    # CV públic enllaçat des del menú i de Contacte
 │   ├── css/
 │   │   └── site.css           # Estils del lloc
 │   └── js/
+│       ├── analytics.js       # Esdeveniments sense cookies (Plausible)
+│       ├── contact-copy.js    # Còpia de l'email amb feedback
 │       ├── intro-config.js    # Paràmetres centralitzats de la intro
 │       └── intro-overlay.js   # Motor de la cortina i l'acordió variable
-├── images/                    # Retrat, icones i manifest
+├── images/                    # Retrat optimitzat (AVIF/WebP), OG, icones i manifest
 ├── contact/                   # Redirecció de l'antiga URL de contacte
 ├── curriculumvitae/           # Redirecció de l'antiga URL del CV
 └── projects/                  # Redireccions de les antigues URL de projectes

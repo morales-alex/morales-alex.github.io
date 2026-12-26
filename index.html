@@ -10,8 +10,43 @@
   <meta property="og:title" content="Àlex Morales Luna — Enginyeria, software i sistemes">
   <meta property="og:description" content="Portafolis d'Àlex Morales Luna, estudiant d'Enginyeria Informàtica (UAB) disponible per a pràctiques en software, dades i sistemes.">
   <meta property="og:url" content="https://morales-alex.github.io/">
+  <meta property="og:image" content="https://morales-alex.github.io/images/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portfoli d'Àlex Morales Luna: de problemes reals a solucions que encaixen.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Àlex Morales Luna — Enginyeria, software i sistemes">
+  <meta name="twitter:description" content="Portafolis d'Àlex Morales Luna, estudiant d'Enginyeria Informàtica (UAB) disponible per a pràctiques en software, dades i sistemes.">
+  <meta name="twitter:image" content="https://morales-alex.github.io/images/og-image.png">
   <title>Àlex Morales Luna — Enginyeria, software i sistemes</title>
   <link rel="canonical" href="https://morales-alex.github.io/">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Àlex Morales Luna",
+      "url": "https://morales-alex.github.io/",
+      "image": "https://morales-alex.github.io/images/profile.png",
+      "jobTitle": "Estudiant d'Enginyeria Informàtica",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universitat Autònoma de Barcelona"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/alex-morales-luna",
+        "https://github.com/morales-alex"
+      ],
+      "knowsLanguage": ["ca", "es"],
+      "knowsAbout": [
+        "Desenvolupament de programari",
+        "Ciència de dades",
+        "Intel·ligència artificial",
+        "Sistemes i infraestructura",
+        "Ciberseguretat"
+      ]
+    }
+  </script>
   <link rel="manifest" href="/images/site.webmanifest?v=2">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -21,7 +56,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@1&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="/assets/css/site.css?v=8">
+  <link rel="stylesheet" href="/assets/css/site.css?v=9">
   <script>
     document.documentElement.classList.add("intro-pending");
     window.setTimeout(function () {
@@ -29,9 +64,19 @@
     }, 4000);
   </script>
   <noscript><style>html.intro-pending body { visibility: visible !important; }</style></noscript>
-  <script src="/assets/js/intro-config.js?v=4" defer></script>
-  <script src="/assets/js/intro-overlay.js?v=4" defer></script>
+  <script>
+    if (window.location.hostname === "morales-alex.github.io") {
+      var plausibleScript = document.createElement("script");
+      plausibleScript.defer = true;
+      plausibleScript.src = "https://plausible.io/js/script.js";
+      plausibleScript.setAttribute("data-domain", "morales-alex.github.io");
+      document.head.appendChild(plausibleScript);
+    }
+  </script>
+  <script src="/assets/js/intro-config.js?v=5" defer></script>
+  <script src="/assets/js/intro-overlay.js?v=5" defer></script>
   <script src="/assets/js/contact-copy.js?v=1" defer></script>
+  <script src="/assets/js/analytics.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contingut">Ves al contingut</a>
@@ -42,6 +87,7 @@
         <li><a href="#projectes">Projectes</a></li>
         <li><a href="#experiencia">Experiència</a></li>
         <li><a href="#sobre-mi">Sobre mi</a></li>
+        <li><a href="assets/cv-alex-morales.pdf" target="_blank" rel="noopener noreferrer" data-track="CV" data-track-location="menu">CV</a></li>
         <li><a class="nav-contact" href="#contacte">Contacte <span aria-hidden="true">↗</span></a></li>
       </ul>
     </nav>
@@ -63,7 +109,11 @@
       </div>
       <div class="hero-visual">
         <div class="portrait-frame">
-          <img src="/images/profile.png" alt="Retrat d'Àlex Morales Luna" width="1080" height="1500" fetchpriority="high">
+          <picture>
+            <source type="image/avif" srcset="/images/profile-760.avif 760w, /images/profile-1080.avif 1080w" sizes="(max-width: 600px) 86vw, (max-width: 900px) 340px, 380px">
+            <source type="image/webp" srcset="/images/profile-760.webp 760w, /images/profile-1080.webp 1080w" sizes="(max-width: 600px) 86vw, (max-width: 900px) 340px, 380px">
+            <img src="/images/profile.png" alt="Retrat d'Àlex Morales Luna" width="1080" height="1217" fetchpriority="high">
+          </picture>
           <span class="portrait-mark" aria-hidden="true">ÀM</span>
         </div>
         <div class="photo-note"><span class="note-star" aria-hidden="true">✳</span><span>Curiós per naturalesa.<br>Enginyer en construcció.</span></div>
@@ -231,7 +281,7 @@
           </div>
           <a href="https://www.linkedin.com/in/alex-morales-luna" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
           <a href="https://github.com/morales-alex" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          <a class="contact-cv" href="assets/cv-alex-morales.pdf" target="_blank" rel="noopener noreferrer">CV (PDF) <span aria-hidden="true">↗</span></a>
+          <a class="contact-cv" href="assets/cv-alex-morales.pdf" target="_blank" rel="noopener noreferrer" data-track="CV" data-track-location="contacte">CV (PDF) <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
